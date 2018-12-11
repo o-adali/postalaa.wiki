@@ -3,7 +3,7 @@
 09/12/2018 Runtime -52 hatası giderildi
 11/12/2018 Kurulum sırasında Outlook kişilerini veri tabanı dosyasına (P.xlsx) otomatik aktarma seçeneği eklendi.      
 
-/-/-/-/-/-/-/-/-/-/-/-/-/-/    
+---------------------------------------------------------------------------------------------------------------------------
    
 # ENGLISH
 09/12/2018 Postalaa V101 Beta version released      
