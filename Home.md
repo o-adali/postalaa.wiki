@@ -12,4 +12,4 @@
 * 09/12/2018 Runtime -52 Error fixed  
 * 11/12/2018 A feature added that get my outlook contacts to database(P.xlsx) automatically during the installation.
 * 11/12/2018 Create desktop icon added
-* 07/02/2019 Fixed an "Unexpected Error" error during installation on some computers.
+* 07/02/2019 Fixed "Unexpected Error" during installation on some computers.
